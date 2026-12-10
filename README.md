@@ -1,2 +1,2 @@
-# Pan-cfRNA-seq
-repository for Pan-cfRNA-seq code
+# CfRNA-Project
+repository for CfRNA-Project code
